@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Field Work | Gallery — Enviro Solution Remediation Services</title>
+    <meta name="description" content="Reclaimed materials and completed demolition and abatement projects across Atlantic Canada.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = { theme: { extend: {
+            colors: { atlantic: { 50:'#f0f7ff',100:'#e0effe',800:'#1e40af',900:'#1e3a8a' }, maritime: { 50:'#f7fbe8',600:'#a8cf44',700:'#8cb033' }, slate: { 950:'#0f172a' } },
+            fontFamily: { sans: ['Urbanist','sans-serif'], serif: ['Playfair Display','serif'] }
+        } } }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,400&family=Urbanist:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="icon" type="image/png" href="ESLogos/es-icon.png">
+    <style>
+        @keyframes es-drop { 0%{transform:translateY(-120%) rotate(-8deg);opacity:0} 55%{transform:translateY(0) rotate(0);opacity:1} 70%{transform:translateY(-14%) rotate(2deg)} 85%{transform:translateY(0) rotate(0)} 92%{transform:translateY(-5%)} 100%{transform:translateY(0)} }
+        .es-icon-animate { animation: es-drop 1.15s cubic-bezier(0.25,0.8,0.4,1) both; }
+        #es-loader { position:fixed; inset:0; z-index:100; display:flex; align-items:center; justify-content:center; background:#0f172a; transition:opacity .6s ease, visibility .6s ease; }
+        #es-loader.es-hide { opacity:0; visibility:hidden; }
+        #es-loader img { width:96px; height:auto; }
+        @media (prefers-reduced-motion: reduce){ .es-icon-animate{animation:none} #es-loader{transition:none} }
+    </style>
+</head>
+<body class="bg-slate-950 text-slate-100 font-sans antialiased selection:bg-maritime-600 selection:text-slate-950">
+
+    <div id="es-loader"><img src="ESLogos/es-icon.png" alt="Enviro Solution" class="es-icon-animate"></div>
+
+    <nav class="fixed top-0 left-0 w-full z-50 bg-slate-950/90 backdrop-blur-md border-b border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <a href="index.html" class="flex items-center gap-3"><img src="ESLogos/es-logo-grwh.png" alt="Enviro Solution Remediation Services" class="h-12 w-auto"></a>
+                <div class="hidden md:flex items-center gap-8">
+                    <a href="index.html" class="text-slate-300 hover:text-maritime-600 font-medium transition-colors">Homeport</a>
+                    <a href="about.html" class="text-slate-300 hover:text-maritime-600 font-medium transition-colors">Our Roots</a>
+                    <a href="services.html" class="text-slate-300 hover:text-maritime-600 font-medium transition-colors">The Heavy Lifting</a>
+                    <a href="team.html" class="text-slate-300 hover:text-maritime-600 font-medium transition-colors">Our Crew</a>
+                    <a href="gallery.html" class="text-maritime-600 font-medium transition-colors">Field Work</a>
+                    <a href="contact.html" class="bg-maritime-600 hover:bg-maritime-700 text-slate-950 px-5 py-2.5 rounded-lg font-semibold transition-all shadow-lg shadow-maritime-600/10">The Foreman's Desk</a>
+                </div>
+                <div class="md:hidden"><button id="menu-btn" class="text-slate-400 hover:text-white focus:outline-none" aria-label="Open menu"><i class="fa-solid fa-bars text-2xl"></i></button></div>
+            </div>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-slate-950 border-b border-slate-800 px-4 pt-2 pb-6 space-y-3">
+            <a href="index.html" class="block text-slate-300 hover:text-maritime-600 py-2 font-medium">Homeport</a>
+            <a href="about.html" class="block text-slate-300 hover:text-maritime-600 py-2 font-medium">Our Roots</a>
+            <a href="services.html" class="block text-slate-300 hover:text-maritime-600 py-2 font-medium">The Heavy Lifting</a>
+            <a href="team.html" class="block text-slate-300 hover:text-maritime-600 py-2 font-medium">Our Crew</a>
+            <a href="gallery.html" class="block text-maritime-600 py-2 font-medium">Field Work</a>
+            <a href="contact.html" class="block bg-maritime-600 text-center text-slate-950 py-3 rounded-lg font-semibold">The Foreman's Desk</a>
+        </div>
+    </nav>
+
+    <header class="pt-36 pb-16 border-b border-slate-800 relative overflow-hidden">
+        <div class="absolute top-0 left-0 w-96 h-96 bg-atlantic-800/10 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
+            <span class="text-xs font-bold uppercase tracking-widest text-maritime-600 block mb-4">Field Work</span>
+            <h1 class="font-serif text-4xl sm:text-6xl font-bold text-white leading-tight">Preserving the Maritime Story</h1>
+            <p class="text-xl text-slate-400 font-light mt-6 max-w-2xl mx-auto">Every artifact rescued by our deconstruction crews represents historic materials saved from local landfills to live a second life.</p>
+        </div>
+    </header>
+
+    <!-- ===== GALLERY GRID =====
+         Swap the bg-[url('...')] placeholders for your own project photos:
+         style="background-image:url('gallery/your-photo.jpg')"
+    -->
+    <section class="py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                <div class="group relative overflow-hidden rounded-2xl border border-slate-800 bg-slate-900">
+                    <div class="h-72 overflow-hidden">
+                        <img src="gallery/site-abatement-spray.jpg" alt="Enviro Solution technician in full protective suit applying encapsulant with negative air machines running" class="w-full h-full object-cover object-top group-hover:scale-[1.03] transition-transform duration-500">
+                    </div>
+                    <div class="p-6">
+                        <span class="text-xs font-mono text-maritime-600 tracking-wider block mb-1">Hazardous Material Abatement</span>
+                        <h4 class="text-lg font-bold text-white">Full-Containment Abatement in Progress</h4>
+                        <p class="text-sm text-slate-400 mt-2 font-light">Suited up with negative-air filtration running — controlled, compliant removal that protects the rest of the building.</p>
+                    </div>
+                </div>
+                <div class="group relative overflow-hidden rounded-2xl border border-slate-800 bg-slate-900">
+                    <div class="h-72 overflow-hidden">
+                        <img src="gallery/site-mould-containment.jpg" alt="Sealed mould abatement containment entrance with warning signage and HEPA filtration equipment" class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-500">
+                    </div>
+                    <div class="p-6">
+                        <span class="text-xs font-mono text-maritime-600 tracking-wider block mb-1">Mould Remediation</span>
+                        <h4 class="text-lg font-bold text-white">Sealed Containment, Proper Signage</h4>
+                        <p class="text-sm text-slate-400 mt-2 font-light">Poly-sealed entry, sticky mats, and HEPA air handling — mould stays contained until it's gone, every time.</p>
+                    </div>
+                </div>
+                <div class="group relative overflow-hidden rounded-2xl border border-slate-800 bg-slate-900">
+                    <div class="h-72 overflow-hidden">
+                        <img src="gallery/site-floor-removal.jpg" alt="Crew members in hi-vis removing and bagging floor tile during a selective strip-out" class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-500">
+                    </div>
+                    <div class="p-6">
+                        <span class="text-xs font-mono text-maritime-600 tracking-wider block mb-1">Selective Deconstruction</span>
+                        <h4 class="text-lg font-bold text-white">Floor Strip-Out, Bagged at the Source</h4>
+                        <p class="text-sm text-slate-400 mt-2 font-light">Material removed, sorted, and sealed on the spot — an immaculate site is part of the job, not an afterthought.</p>
+                    </div>
+                </div>
+                <div class="group relative overflow-hidden rounded-2xl border border-slate-800 bg-slate-900">
+                    <div class="h-72 overflow-hidden">
+                        <img src="gallery/site-blueprints.jpg" alt="The Enviro Solution crew gathered around blueprints planning the job" class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-500">
+                    </div>
+                    <div class="p-6">
+                        <span class="text-xs font-mono text-maritime-600 tracking-wider block mb-1">How We Work</span>
+                        <h4 class="text-lg font-bold text-white">Planned Together, Done Right</h4>
+                        <p class="text-sm text-slate-400 mt-2 font-light">Every takedown starts at the table — the whole crew on the same page before a single tool comes out.</p>
+                    </div>
+                </div>
+                <div class="group relative overflow-hidden rounded-2xl border border-slate-800 bg-slate-900 sm:col-span-2">
+                    <div class="h-72 overflow-hidden">
+                        <img src="gallery/site-concrete-sawing.jpg" alt="Diamond blade floor saw making a wet cut through a concrete slab" class="w-full h-full object-cover object-center group-hover:scale-[1.03] transition-transform duration-500">
+                    </div>
+                    <div class="p-6">
+                        <span class="text-xs font-mono text-maritime-600 tracking-wider block mb-1">Concrete Cutting &amp; Drilling</span>
+                        <h4 class="text-lg font-bold text-white">Diamond Blade, Wet Cut, Clean Line</h4>
+                        <p class="text-sm text-slate-400 mt-2 font-light">Water-suppressed sawing keeps dust down and edges precise — controlled cuts through solid slab without collateral cracking.</p>
+                    </div>
+                </div>
+            </div>
+
+                        <p class="text-center text-slate-500 text-sm mt-12"><i class="fa-solid fa-circle-info text-maritime-600 mr-2"></i>More project photos coming soon.</p>
+        </div>
+    </section>
+
+    <footer class="bg-slate-950 border-t border-slate-900 py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 sm:grid-cols-3 gap-8 items-start">
+            <div class="flex items-center gap-3"><img src="ESLogos/es-logo-grwh.png" alt="Enviro Solution Remediation Services" class="h-12 w-auto"></div>
+            <div class="text-sm text-slate-400 space-y-2">
+                <p><i class="fa-solid fa-envelope text-maritime-600 mr-2"></i><a href="mailto:info@envirosolution.ca" class="hover:text-maritime-600">info@envirosolution.ca</a></p>
+                <p><i class="fa-solid fa-phone text-maritime-600 mr-2"></i>Moncton <a href="tel:+15062959056" class="hover:text-maritime-600">(506) 295-9056</a></p>
+                <p><i class="fa-solid fa-phone text-maritime-600 mr-2"></i>Halifax <a href="tel:+19024101842" class="hover:text-maritime-600">(902) 410-1842</a></p>
+            </div>
+            <div class="text-sm text-slate-500 sm:text-right space-y-2">
+                <p class="text-slate-400"><i class="fa-solid fa-location-dot text-maritime-600 mr-2"></i>Serving NB &middot; NS &middot; PEI</p>
+                <p>&copy; 2026 Enviro Solution Remediation Services.</p>
+                <p>Protecting what matters most.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        if (menuBtn) { menuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+            document.querySelectorAll('#mobile-menu a').forEach(l => l.addEventListener('click', () => mobileMenu.classList.add('hidden'))); }
+        window.addEventListener('load', () => { const loader = document.getElementById('es-loader'); if (!loader) return;
+            const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+            setTimeout(() => loader.classList.add('es-hide'), reduce ? 200 : 1250); });
+    </script>
+</body>
+</html>

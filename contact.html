@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Foreman's Desk | Contact — Enviro Solution Remediation Services</title>
+    <meta name="description" content="Get in touch with Enviro Solution Remediation Services. Offices in Moncton and Halifax, serving NB, NS, and PEI.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = { theme: { extend: {
+            colors: { atlantic: { 50:'#f0f7ff',100:'#e0effe',800:'#1e40af',900:'#1e3a8a' }, maritime: { 50:'#f7fbe8',600:'#a8cf44',700:'#8cb033' }, slate: { 950:'#0f172a' } },
+            fontFamily: { sans: ['Urbanist','sans-serif'], serif: ['Playfair Display','serif'] }
+        } } }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,400&family=Urbanist:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="icon" type="image/png" href="ESLogos/es-icon.png">
+    <style>
+        @keyframes es-drop { 0%{transform:translateY(-120%) rotate(-8deg);opacity:0} 55%{transform:translateY(0) rotate(0);opacity:1} 70%{transform:translateY(-14%) rotate(2deg)} 85%{transform:translateY(0) rotate(0)} 92%{transform:translateY(-5%)} 100%{transform:translateY(0)} }
+        .es-icon-animate { animation: es-drop 1.15s cubic-bezier(0.25,0.8,0.4,1) both; }
+        #es-loader { position:fixed; inset:0; z-index:100; display:flex; align-items:center; justify-content:center; background:#0f172a; transition:opacity .6s ease, visibility .6s ease; }
+        #es-loader.es-hide { opacity:0; visibility:hidden; }
+        #es-loader img { width:96px; height:auto; }
+        @media (prefers-reduced-motion: reduce){ .es-icon-animate{animation:none} #es-loader{transition:none} }
+    </style>
+</head>
+<body class="bg-slate-950 text-slate-100 font-sans antialiased selection:bg-maritime-600 selection:text-slate-950">
+
+    <div id="es-loader"><img src="ESLogos/es-icon.png" alt="Enviro Solution" class="es-icon-animate"></div>
+
+    <nav class="fixed top-0 left-0 w-full z-50 bg-slate-950/90 backdrop-blur-md border-b border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <a href="index.html" class="flex items-center gap-3"><img src="ESLogos/es-logo-grwh.png" alt="Enviro Solution Remediation Services" class="h-12 w-auto"></a>
+                <div class="hidden md:flex items-center gap-8">
+                    <a href="index.html" class="text-slate-300 hover:text-maritime-600 font-medium transition-colors">Homeport</a>
+                    <a href="about.html" class="text-slate-300 hover:text-maritime-600 font-medium transition-colors">Our Roots</a>
+                    <a href="services.html" class="text-slate-300 hover:text-maritime-600 font-medium transition-colors">The Heavy Lifting</a>
+                    <a href="team.html" class="text-slate-300 hover:text-maritime-600 font-medium transition-colors">Our Crew</a>
+                    <a href="gallery.html" class="text-slate-300 hover:text-maritime-600 font-medium transition-colors">Field Work</a>
+                    <a href="contact.html" class="bg-maritime-600 hover:bg-maritime-700 text-slate-950 px-5 py-2.5 rounded-lg font-semibold transition-all shadow-lg shadow-maritime-600/10">The Foreman's Desk</a>
+                </div>
+                <div class="md:hidden"><button id="menu-btn" class="text-slate-400 hover:text-white focus:outline-none" aria-label="Open menu"><i class="fa-solid fa-bars text-2xl"></i></button></div>
+            </div>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-slate-950 border-b border-slate-800 px-4 pt-2 pb-6 space-y-3">
+            <a href="index.html" class="block text-slate-300 hover:text-maritime-600 py-2 font-medium">Homeport</a>
+            <a href="about.html" class="block text-slate-300 hover:text-maritime-600 py-2 font-medium">Our Roots</a>
+            <a href="services.html" class="block text-slate-300 hover:text-maritime-600 py-2 font-medium">The Heavy Lifting</a>
+            <a href="team.html" class="block text-slate-300 hover:text-maritime-600 py-2 font-medium">Our Crew</a>
+            <a href="gallery.html" class="block text-slate-300 hover:text-maritime-600 py-2 font-medium">Field Work</a>
+            <a href="contact.html" class="block bg-maritime-600 text-center text-slate-950 py-3 rounded-lg font-semibold">The Foreman's Desk</a>
+        </div>
+    </nav>
+
+    <header class="pt-36 pb-12 relative overflow-hidden">
+        <div class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1557683316-973673baf926?q=80&w=1200&auto=format&fit=crop')] bg-cover opacity-5 pointer-events-none mix-blend-overlay"></div>
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center space-y-6">
+            <span class="text-xs font-bold uppercase tracking-widest text-maritime-600 block">The Foreman's Desk</span>
+            <h1 class="font-serif text-4xl sm:text-6xl font-bold text-white">Let's Clear the Path Together</h1>
+            <p class="text-xl text-slate-300 font-light max-w-2xl mx-auto">Got a structure that needs to come down, or a complex remediation project? Pull up a chair and let's map it out like neighbors.</p>
+        </div>
+    </header>
+
+    <!-- ===== CONTACT CARDS ===== -->
+    <section class="pb-8">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 sm:grid-cols-3 gap-4">
+            <a href="mailto:info@envirosolution.ca" class="bg-slate-900 border border-slate-800 hover:border-maritime-600/40 rounded-2xl p-6 text-center transition-all">
+                <i class="fa-solid fa-envelope text-maritime-600 text-2xl mb-3 block"></i>
+                <span class="block text-xs text-slate-500 uppercase tracking-widest mb-1">Email</span>
+                <span class="text-white font-semibold text-sm break-words">info@envirosolution.ca</span>
+            </a>
+            <a href="tel:+15062959056" class="bg-slate-900 border border-slate-800 hover:border-maritime-600/40 rounded-2xl p-6 text-center transition-all">
+                <i class="fa-solid fa-phone text-maritime-600 text-2xl mb-3 block"></i>
+                <span class="block text-xs text-slate-500 uppercase tracking-widest mb-1">Moncton</span>
+                <span class="text-white font-semibold">(506) 295-9056</span>
+            </a>
+            <a href="tel:+19024101842" class="bg-slate-900 border border-slate-800 hover:border-maritime-600/40 rounded-2xl p-6 text-center transition-all">
+                <i class="fa-solid fa-phone text-maritime-600 text-2xl mb-3 block"></i>
+                <span class="block text-xs text-slate-500 uppercase tracking-widest mb-1">Halifax</span>
+                <span class="text-white font-semibold">(902) 410-1842</span>
+            </a>
+        </div>
+    </section>
+
+    <!-- ===== FORM ===== -->
+    <section class="pb-24">
+        <div class="max-w-2xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-slate-900 border border-slate-800 rounded-3xl p-8 text-left shadow-2xl">
+                <!-- NOTE: To make this form actually send, connect it to a form service
+                     (e.g. Formspree): set action="https://formspree.io/f/yourID" method="POST"
+                     and remove the onsubmit handler below. -->
+                <form class="space-y-6" onsubmit="event.preventDefault(); document.getElementById('form-note').classList.remove('hidden');">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-sm font-semibold text-slate-300 mb-2">Your Name</label>
+                            <input type="text" name="name" required class="w-full bg-slate-950 border border-slate-800 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-maritime-600 transition-colors" placeholder="Handshake Partner">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-semibold text-slate-300 mb-2">Phone Number</label>
+                            <input type="tel" name="phone" class="w-full bg-slate-950 border border-slate-800 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-maritime-600 transition-colors" placeholder="(902) 555-0123">
+                        </div>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-semibold text-slate-300 mb-2">Email</label>
+                        <input type="email" name="email" class="w-full bg-slate-950 border border-slate-800 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-maritime-600 transition-colors" placeholder="you@example.com">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-semibold text-slate-300 mb-2">What can we help with?</label>
+                        <select name="service" class="w-full bg-slate-950 border border-slate-800 rounded-xl px-4 py-3 text-slate-300 focus:outline-none focus:border-maritime-600 transition-colors">
+                            <option>Asbestos &amp; Lead Abatement</option>
+                            <option>Mould Remediation</option>
+                            <option>Core Drilling</option>
+                            <option>Floor / Concrete Sawing</option>
+                            <option>Floor Grinding</option>
+                            <option>Structural &amp; Selective Deconstruction</option>
+                            <option>Robotic Demolition</option>
+                            <option>Not sure yet — need advice</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-semibold text-slate-300 mb-2">Tell us about the project</label>
+                        <textarea name="message" rows="3" class="w-full bg-slate-950 border border-slate-800 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-maritime-600 transition-colors" placeholder="Property location, timeline, and anything you want to protect or salvage..."></textarea>
+                    </div>
+                    <button type="submit" class="w-full bg-maritime-600 hover:bg-maritime-700 text-slate-950 font-bold py-4 rounded-xl transition-all text-lg shadow-lg shadow-maritime-600/10">Submit Project Request</button>
+                    <p id="form-note" class="hidden text-center text-maritime-600 text-sm"><i class="fa-solid fa-circle-check mr-2"></i>Thanks! This form needs to be connected to email before it sends — for now, please reach us directly at info@envirosolution.ca.</p>
+                </form>
+            </div>
+
+            <div class="pt-8 flex flex-col sm:flex-row items-center justify-center gap-6 text-slate-400 text-sm">
+                <span><i class="fa-solid fa-location-dot text-maritime-600 mr-2"></i>Proudly serving New Brunswick, Nova Scotia &amp; PEI</span>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-slate-950 border-t border-slate-900 py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 sm:grid-cols-3 gap-8 items-start">
+            <div class="flex items-center gap-3"><img src="ESLogos/es-logo-grwh.png" alt="Enviro Solution Remediation Services" class="h-12 w-auto"></div>
+            <div class="text-sm text-slate-400 space-y-2">
+                <p><i class="fa-solid fa-envelope text-maritime-600 mr-2"></i><a href="mailto:info@envirosolution.ca" class="hover:text-maritime-600">info@envirosolution.ca</a></p>
+                <p><i class="fa-solid fa-phone text-maritime-600 mr-2"></i>Moncton <a href="tel:+15062959056" class="hover:text-maritime-600">(506) 295-9056</a></p>
+                <p><i class="fa-solid fa-phone text-maritime-600 mr-2"></i>Halifax <a href="tel:+19024101842" class="hover:text-maritime-600">(902) 410-1842</a></p>
+            </div>
+            <div class="text-sm text-slate-500 sm:text-right space-y-2">
+                <p class="text-slate-400"><i class="fa-solid fa-location-dot text-maritime-600 mr-2"></i>Serving NB &middot; NS &middot; PEI</p>
+                <p>&copy; 2026 Enviro Solution Remediation Services.</p>
+                <p>Protecting what matters most.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        if (menuBtn) { menuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+            document.querySelectorAll('#mobile-menu a').forEach(l => l.addEventListener('click', () => mobileMenu.classList.add('hidden'))); }
+        window.addEventListener('load', () => { const loader = document.getElementById('es-loader'); if (!loader) return;
+            const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+            setTimeout(() => loader.classList.add('es-hide'), reduce ? 200 : 1250); });
+    </script>
+</body>
+</html>

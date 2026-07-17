@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Roots | About — Enviro Solution Remediation Services</title>
+    <meta name="description" content="Locally owned demolition and remediation built on Maritime pride, honest pricing, and handshake integrity.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = { theme: { extend: {
+            colors: { atlantic: { 50:'#f0f7ff',100:'#e0effe',800:'#1e40af',900:'#1e3a8a' }, maritime: { 50:'#f7fbe8',600:'#a8cf44',700:'#8cb033' }, slate: { 950:'#0f172a' } },
+            fontFamily: { sans: ['Urbanist','sans-serif'], serif: ['Playfair Display','serif'] }
+        } } }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,400&family=Urbanist:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="icon" type="image/png" href="ESLogos/es-icon.png">
+    <style>
+        @keyframes es-drop { 0%{transform:translateY(-120%) rotate(-8deg);opacity:0} 55%{transform:translateY(0) rotate(0);opacity:1} 70%{transform:translateY(-14%) rotate(2deg)} 85%{transform:translateY(0) rotate(0)} 92%{transform:translateY(-5%)} 100%{transform:translateY(0)} }
+        .es-icon-animate { animation: es-drop 1.15s cubic-bezier(0.25,0.8,0.4,1) both; }
+        #es-loader { position:fixed; inset:0; z-index:100; display:flex; align-items:center; justify-content:center; background:#0f172a; transition:opacity .6s ease, visibility .6s ease; }
+        #es-loader.es-hide { opacity:0; visibility:hidden; }
+        #es-loader img { width:96px; height:auto; }
+        @media (prefers-reduced-motion: reduce){ .es-icon-animate{animation:none} #es-loader{transition:none} }
+    </style>
+</head>
+<body class="bg-slate-950 text-slate-100 font-sans antialiased selection:bg-maritime-600 selection:text-slate-950">
+
+    <div id="es-loader"><img src="ESLogos/es-icon.png" alt="Enviro Solution" class="es-icon-animate"></div>
+
+    <nav class="fixed top-0 left-0 w-full z-50 bg-slate-950/90 backdrop-blur-md border-b border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <a href="index.html" class="flex items-center gap-3"><img src="ESLogos/es-logo-grwh.png" alt="Enviro Solution Remediation Services" class="h-12 w-auto"></a>
+                <div class="hidden md:flex items-center gap-8">
+                    <a href="index.html" class="text-slate-300 hover:text-maritime-600 font-medium transition-colors">Homeport</a>
+                    <a href="about.html" class="text-maritime-600 font-medium transition-colors">Our Roots</a>
+                    <a href="services.html" class="text-slate-300 hover:text-maritime-600 font-medium transition-colors">The Heavy Lifting</a>
+                    <a href="team.html" class="text-slate-300 hover:text-maritime-600 font-medium transition-colors">Our Crew</a>
+                    <a href="gallery.html" class="text-slate-300 hover:text-maritime-600 font-medium transition-colors">Field Work</a>
+                    <a href="contact.html" class="bg-maritime-600 hover:bg-maritime-700 text-slate-950 px-5 py-2.5 rounded-lg font-semibold transition-all shadow-lg shadow-maritime-600/10">The Foreman's Desk</a>
+                </div>
+                <div class="md:hidden"><button id="menu-btn" class="text-slate-400 hover:text-white focus:outline-none" aria-label="Open menu"><i class="fa-solid fa-bars text-2xl"></i></button></div>
+            </div>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-slate-950 border-b border-slate-800 px-4 pt-2 pb-6 space-y-3">
+            <a href="index.html" class="block text-slate-300 hover:text-maritime-600 py-2 font-medium">Homeport</a>
+            <a href="about.html" class="block text-maritime-600 py-2 font-medium">Our Roots</a>
+            <a href="services.html" class="block text-slate-300 hover:text-maritime-600 py-2 font-medium">The Heavy Lifting</a>
+            <a href="team.html" class="block text-slate-300 hover:text-maritime-600 py-2 font-medium">Our Crew</a>
+            <a href="gallery.html" class="block text-slate-300 hover:text-maritime-600 py-2 font-medium">Field Work</a>
+            <a href="contact.html" class="block bg-maritime-600 text-center text-slate-950 py-3 rounded-lg font-semibold">The Foreman's Desk</a>
+        </div>
+    </nav>
+
+    <header class="pt-36 pb-16 border-b border-slate-800 relative overflow-hidden">
+        <div class="absolute top-0 left-0 w-96 h-96 bg-atlantic-800/10 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <span class="text-xs font-bold uppercase tracking-widest text-maritime-600 block mb-4">Our Roots</span>
+            <h1 class="font-serif text-4xl sm:text-6xl font-bold text-white leading-tight max-w-3xl">Built on Hard Work, Backed by Maritime Pride.</h1>
+        </div>
+    </header>
+
+    <section class="py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                <div class="space-y-6">
+                    <div class="w-12 h-1 bg-maritime-600 rounded-full"></div>
+                    <p class="text-slate-300 font-light leading-relaxed text-lg">In the Maritimes, your name and your handshake still mean something. When we founded <span class="text-white font-semibold">Enviro Solution Remediation Services</span>, we set out to prove that heavy industry can co-exist with deep small-town integrity.</p>
+                    <p class="text-slate-400 font-light leading-relaxed">To most companies, demolition is just about what you tear down. But to us, it's about how you treat the land and the people while doing it. We bring a quiet toughness to every site — hiring local, pricing honestly, and refusing to leave a mess for others to fix.</p>
+                    <p class="text-slate-400 font-light leading-relaxed">From hazardous abatement to full structural takedowns, we handle the heavy work with our own crew and our own equipment. No mystery subcontractors, no cut corners — just people who take pride in doing the job right and cleaning up after themselves.</p>
+                </div>
+                <div class="bg-slate-900 p-8 rounded-2xl border border-slate-800 relative">
+                    <div class="absolute -top-6 -right-6 w-24 h-24 bg-maritime-600/10 rounded-full blur-xl"></div>
+                    <blockquote class="font-serif text-2xl text-slate-200 italic leading-relaxed relative z-10 border-l-4 border-maritime-600 pl-4">"We saw an industry that was often loud and wasteful. We knew we could handle the heaviest structural challenges while still being good neighbors."</blockquote>
+                    <div class="mt-6 flex items-center gap-4">
+                        <div class="w-10 h-10 rounded-full bg-maritime-600 flex items-center justify-center text-slate-950 font-bold">ES</div>
+                        <div>
+                            <span class="block font-bold text-white">The Enviro Solution Guarantee</span>
+                            <span class="text-xs text-slate-400 uppercase tracking-wider">Handshake Integrity</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== VALUES ===== -->
+    <section class="py-20 bg-slate-900/40 border-y border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+                <h2 class="font-serif text-3xl sm:text-5xl font-bold text-white">What We Stand On</h2>
+                <div class="w-16 h-1 bg-maritime-600 mx-auto rounded-full"></div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-slate-900 border border-slate-800 hover:border-maritime-600/30 p-8 rounded-2xl transition-all hover:-translate-y-1">
+                    <div class="w-12 h-12 bg-maritime-600/10 text-maritime-600 rounded-xl flex items-center justify-center text-2xl mb-6"><i class="fa-solid fa-people-group"></i></div>
+                    <h3 class="text-xl font-bold text-white mb-3">Community &amp; Crew</h3>
+                    <p class="text-slate-400 leading-relaxed font-light">Safety is a neighborly promise. We manage dust, suppress noise, and enforce immaculate site conditions to protect your neighborhood and send our team home safe every night.</p>
+                </div>
+                <div class="bg-slate-900 border border-slate-800 hover:border-maritime-600/30 p-8 rounded-2xl transition-all hover:-translate-y-1">
+                    <div class="w-12 h-12 bg-maritime-600/10 text-maritime-600 rounded-xl flex items-center justify-center text-2xl mb-6"><i class="fa-solid fa-leaf"></i></div>
+                    <h3 class="text-xl font-bold text-white mb-3">Our Environment</h3>
+                    <p class="text-slate-400 leading-relaxed font-light">Wastefulness doesn't sit right with Maritimers. We perform detailed on-site source separation to divert up to 80% of project debris away from local landfills.</p>
+                </div>
+                <div class="bg-slate-900 border border-slate-800 hover:border-maritime-600/30 p-8 rounded-2xl transition-all hover:-translate-y-1">
+                    <div class="w-12 h-12 bg-maritime-600/10 text-maritime-600 rounded-xl flex items-center justify-center text-2xl mb-6"><i class="fa-solid fa-monument"></i></div>
+                    <h3 class="text-xl font-bold text-white mb-3">Maritime Heritage</h3>
+                    <p class="text-slate-400 leading-relaxed font-light">Every old building holds a story. Before heavy machinery ever rolls in, we perform meticulous structural sweeps to rescue valuable local timber, brick, and architectural details.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-6">
+            <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white">Want to meet the people behind the work?</h2>
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                <a href="team.html" class="inline-block bg-maritime-600 hover:bg-maritime-700 text-slate-950 px-8 py-4 rounded-xl font-bold transition-all shadow-xl shadow-maritime-600/10 text-lg">Meet Our Crew</a>
+                <a href="contact.html" class="inline-block border border-slate-700 hover:border-slate-500 hover:bg-slate-900 text-slate-300 hover:text-white px-8 py-4 rounded-xl font-bold transition-all text-lg">Get in Touch</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-slate-950 border-t border-slate-900 py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 sm:grid-cols-3 gap-8 items-start">
+            <div class="flex items-center gap-3"><img src="ESLogos/es-logo-grwh.png" alt="Enviro Solution Remediation Services" class="h-12 w-auto"></div>
+            <div class="text-sm text-slate-400 space-y-2">
+                <p><i class="fa-solid fa-envelope text-maritime-600 mr-2"></i><a href="mailto:info@envirosolution.ca" class="hover:text-maritime-600">info@envirosolution.ca</a></p>
+                <p><i class="fa-solid fa-phone text-maritime-600 mr-2"></i>Moncton <a href="tel:+15062959056" class="hover:text-maritime-600">(506) 295-9056</a></p>
+                <p><i class="fa-solid fa-phone text-maritime-600 mr-2"></i>Halifax <a href="tel:+19024101842" class="hover:text-maritime-600">(902) 410-1842</a></p>
+            </div>
+            <div class="text-sm text-slate-500 sm:text-right space-y-2">
+                <p class="text-slate-400"><i class="fa-solid fa-location-dot text-maritime-600 mr-2"></i>Serving NB &middot; NS &middot; PEI</p>
+                <p>&copy; 2026 Enviro Solution Remediation Services.</p>
+                <p>Protecting what matters most.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        if (menuBtn) { menuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+            document.querySelectorAll('#mobile-menu a').forEach(l => l.addEventListener('click', () => mobileMenu.classList.add('hidden'))); }
+        window.addEventListener('load', () => { const loader = document.getElementById('es-loader'); if (!loader) return;
+            const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+            setTimeout(() => loader.classList.add('es-hide'), reduce ? 200 : 1250); });
+    </script>
+</body>
+</html>
